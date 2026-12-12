@@ -13,7 +13,7 @@ export type ServiceSummary = {
 export const SERVICES: ServiceSummary[] = [
   { title: 'Maquillaje Social', image: socialMakeupImage, href: '/servicios/social' },
   { title: 'Maquillaje Novias', image: bridalMakeupImage, href: '/servicios/novias' },
-  { title: 'Diseño Cejas', image: browDesignImage, href: '/servicios/cejas' }
+  { title: 'Diseño de Cejas', image: browDesignImage, href: '/servicios/cejas' }
 ]
 
 export type SocialMakeupOption = {
@@ -42,4 +42,4 @@ export const SOCIAL_MAKEUP_OPTIONS: SocialMakeupOption[] = [
 export const BRIDAL_MAKEUP_WHATSAPP_MESSAGE =
   'Hola, me gustaría solicitar presupuesto para el servicio de maquillaje de novias.'
 
-export const BROW_DESIGN_WHATSAPP_MESSAGE = 'Hola, me gustaría solicitar turno para perfilado de cejas.'
+export const BROW_DESIGN_WHATSAPP_MESSAGE = 'Hola, me gustaría solicitar turno para diseño de cejas.'

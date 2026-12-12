@@ -32,11 +32,11 @@ export default function Page() {
         <Breadcrumb
           pages={[
             { name: 'Servicios', href: '/servicios' },
-            { name: 'Cejas', href: '/servicios/cejas', current: true }
+            { name: 'Diseño de Cejas', href: '/servicios/cejas', current: true }
           ]}
         />
       </div>
-      <SectionTitle>Diseño de cejas</SectionTitle>
+      <SectionTitle>Diseño de Cejas</SectionTitle>
       <BrowDesign />
     </>
   )
